@@ -48,8 +48,8 @@
     0,
     1,
     1,
-    1,
-    1
+    0,
+    0
   ],
   "intervals": [
     {
@@ -64,11 +64,11 @@
     },
     {
       "start": "22:00",
-      "end": "24:00",
+      "end": "23:00",
       "status": "outage"
     }
   ],
-  "totalOutageMinutes": 420,
+  "totalOutageMinutes": 360,
   "hours": [
     0,
     0,
@@ -93,9 +93,9 @@
     0,
     0,
     1,
-    1
+    0
   ],
   "date": "2026-11-29",
   "source": "official-telegram-bot",
-  "updatedAt": "2026-11-29T22:55:51+02:00"
+  "updatedAt": "2026-11-29T23:12:36+02:00"
 }
