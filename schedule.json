@@ -14,10 +14,10 @@
     0,
     0,
     0,
-    2,
-    2,
-    2,
-    2,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -53,11 +53,6 @@
   ],
   "intervals": [
     {
-      "start": "06:00",
-      "end": "08:00",
-      "status": "planned"
-    },
-    {
       "start": "12:00",
       "end": "14:00",
       "status": "planned"
@@ -68,7 +63,7 @@
       "status": "planned"
     }
   ],
-  "totalOutageMinutes": 360,
+  "totalOutageMinutes": 240,
   "hours": [
     0,
     0,
@@ -76,8 +71,8 @@
     0,
     0,
     0,
-    2,
-    2,
+    0,
+    0,
     0,
     0,
     0,
@@ -97,5 +92,5 @@
   ],
   "date": "2026-12-04",
   "source": "official-telegram-bot",
-  "updatedAt": "2026-12-04T04:57:06+02:00"
+  "updatedAt": "2026-12-04T05:43:31+02:00"
 }
